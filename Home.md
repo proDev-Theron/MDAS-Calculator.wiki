@@ -5,23 +5,22 @@ Follow me on GitHub for more Projects**
 
 ## The Main Screen 
 maybe useless but the longest quarantine period in the world can make you do such a thing.
-`
-||==============================||
-||   Theron Adrianne A. Bueno   ||
-||          Calculator          ||
-|| www.github.com/prodev-theron ||
-||Say hi prodev.theron@gmail.com||
-||==============================||
 
-Press any key to continue . . . 
-`
+`||==============================||`
+`||   Theron Adrianne A. Bueno   ||`
+`||          Calculator          ||`
+`|| www.github.com/prodev-theron ||`
+`||Say hi prodev.theron@gmail.com||`
+`||==============================||`
+
+`Press any key to continue . . . `
+
 ## Enter the first number
 Either float/double/decimal or integer/negative or positive whole number  is accepted
-`
-Enter two real numbers to evaluate
-Enter the first number:
 
-`
+`Enter two real numbers to evaluate`
+`Enter the first number:`
+
 Then Press Enter
 ## Enter the Second Number
 `Enter the second number: 
