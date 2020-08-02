@@ -4,7 +4,7 @@ Created by Theron Adrianne A. Bueno (2020)
 Follow me on GitHub for more Projects**
 
 ## The Main Screen 
--- maybe useless but the longest quarantine period in the world can make you do such a thing.
+maybe useless but the longest quarantine period in the world can make you do such a thing.
 `
 ||==============================||
 ||   Theron Adrianne A. Bueno   ||
@@ -24,8 +24,10 @@ Enter the first number:
 `
 Then Press Enter
 ## Enter the Second Number
-`Enter the second number: `
+`Enter the second number: 
+`
 Same as the first number, input then press enter
+
 ## Input Operation to be used
 `Input [+] to add, [-] to subtract, [*] to multiply, [/] to divide`
 Be careful of input, I created a case where wrong input exits the program.
